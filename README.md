@@ -1,16 +1,24 @@
-## Hi there 👋
+# Bonjour, je suis Matthis Gendrin 👋
 
-<!--
-**matthisgendrin/matthisgendrin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Passionné d'informatique et de PC depuis toujours, je me suis lancé dans une reconversion professionnelle vers la cybersécurité.
 
-Here are some ideas to get you started:
+## 🎓 Formation
+- Cybersécurité, IFAPME Dinant (dès le 4 janvier 2027)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## ⚡ Parcours précédent
+- Électricité et maintenance : stages chez Walibi et Belgotec, apprentissage d'électricien
+- Diplômes : CESS, VCA, domotique, technicien de maintenance en équipement technique
+
+## 🔧 Compétences
+- Windows (bases)
+- GitHub (en apprentissage)
+- Diagnostic de pannes, rigueur et sécurité (VCA)
+
+## 🌍 Langues
+- Français (courant), anglais (notions de base)
+
+## 🎯 Je recherche
+Un stage rémunéré en Wallonie à partir du 4 janvier 2027, pour découvrir les différents domaines de la cybersécurité.
+
+## 📫 Contact
+matthisgendrin1@gmail.com
